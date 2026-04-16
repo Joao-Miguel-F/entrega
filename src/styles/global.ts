@@ -1,0 +1,6 @@
+// Q1b — objeto de estilos globais
+export const globalStyles = {
+  primaryColor: '#5C6BC0',
+  backgroundColor: '#F5F5F5',
+  bodyFontSize: 16,
+};
